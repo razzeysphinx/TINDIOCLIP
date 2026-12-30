@@ -30,7 +30,7 @@ class TitleScene:
                 raise ValueError('Use six-digit hex colors')
         if type(self.duration) not in (int,float) or not math.isfinite(self.duration) or not 0.5<=self.duration<=60:
             raise ValueError('Duration must be 0.5–60 seconds')
-        if (self.width,self.height) not in ((1920,1080),(1080,1920),(1280,720)):
+        if (self.width,self.height) not in ((1920,1080),(1080,1920),(1280,720),(640,360)):
             raise ValueError('Unsupported dimensions')
 
     def html(self):
