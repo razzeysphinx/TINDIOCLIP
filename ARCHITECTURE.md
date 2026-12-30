@@ -1,0 +1,3 @@
+# ADR-001 — local editing proof before selecting professional shell
+
+Keep Python/Tk alpha and FFmpeg argument-list subprocesses for tested vertical slices. Compare Electron, Tauri and native playback frameworks before final shell decision. v1 project JSON retains additive clip parameters and backward-compatible loads; source media remains unchanged. Source-only preview is explicit. Canonical frame timebase, multitrack compositing, worker isolation and effects-aware playback remain pending. Static original title scenes store validated parameters independently of generated HTML. No upstream runtime execution until pinned dependencies, isolation, local render and visual QA pass.

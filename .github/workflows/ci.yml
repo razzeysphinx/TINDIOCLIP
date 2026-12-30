@@ -1,0 +1,16 @@
+name: Local editor CI
+# Manual only until the private-repository Actions budget is confirmed.
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  editor-tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: sudo apt-get update && sudo apt-get install -y ffmpeg python3-tk xvfb xauth
+      - run: python -m unittest discover -s tests -v

@@ -1,0 +1,3 @@
+# Agent instructions
+
+Read MASTER_SPEC.md (original in supplied continuation archive until imported), DEVELOPMENT_STATUS.md, BACKLOG.md and ARCHITECTURE.md first. Preserve source media, user edits, required attribution and licensing. No spending, cloud services, publication or deployment without authorization. Work in tested independent batches. Before adoption, audit upstream source, pinned license and dependencies. Run tests, record real results, update docs and commit coherent changes. Do not claim completion without acceptance evidence. Prioritize full editing/export MVP and P0 HyperFrames/Explainer evaluation. Continue independent tasks when blocked. Do not run arbitrary template code without isolation.
