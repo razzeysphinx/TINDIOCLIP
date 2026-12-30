@@ -1,0 +1,3 @@
+# Development status — 2026-12-30
+
+F01–F03 partial. Imported alpha engine with backward-compatible clip brightness, saturation, audio/video fades, safe relinking and explicit video stream selection. Original three and three added local Linux tests passed, including real MP4 decode and pixel checks. F05/F06: original script-free parameterized title scene exports HTML using HyperFrames documented root contract; actual upstream runtime and Explainer Video remain uninstalled and unverified. No phase declared complete. No paid services, publishing or deployment. Remote source import is partial; the complete original specification and remaining alpha files are preserved in the local archive. Windows/AMD and GitHub Actions not yet verified.
